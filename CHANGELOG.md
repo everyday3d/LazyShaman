@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1
+
+Fully restart the game after updating (this version adds a new file).
+
+### Changed
+- **A new look:** the shaman windows, buttons and close buttons use the same navy and gold style as Forever Lazy.
+
 ## 0.1.0
 
 First release: Forever Lazy's shaman helpers as an addon of their own.
