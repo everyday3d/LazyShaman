@@ -115,6 +115,7 @@ local function Build()
         y = y - 28
     end
     Button("Put the panel back", 16, y, 230, function() addon.Command("reset") end)
+    if addon.UpdateRow then addon.UpdateRow(panel, 16, y - 40, 440) end
 end
 
 panel:SetScript("OnShow", function() Build(); addon.OptionsRefresh() end)
