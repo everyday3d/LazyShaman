@@ -29,6 +29,10 @@ The totem bar is on when you install it. Tick the rest under Options, AddOns, La
 
 Forever Lazy has these helpers built in. With both installed, LazyShaman stays out of the way.
 
+## Something not working?
+
+Type `/ls debug` in chat. It prints your version and any errors from this addon since you logged in. Do the thing that goes wrong, then type it. Screenshot the lines and send them with your report.
+
 ## 💤 Want the whole package?
 
 LazyShaman is one part of [Forever Lazy](https://github.com/everyday3d/ForeverLazy): arrows and a quest route planner, bags, unit frames, action bars and more in one addon.

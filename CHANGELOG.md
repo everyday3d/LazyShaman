@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.3
+
+Fully restart the game after updating (this version adds a new file).
+
+### New
+- **`/ls debug`:** prints your version and any errors from the addon since you logged in, ready to screenshot for a bug report.
+
 ## 0.1.2
 
 Fully restart the game after updating (this version adds a new file).
