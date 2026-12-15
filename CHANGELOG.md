@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.4
+
+Fully restart the game after updating.
+
+### New
+- After an update, what changed is shown in chat, once.
+
 ## 0.1.3
 
 Fully restart the game after updating (this version adds a new file).

@@ -1,12 +1,13 @@
 ## Interface: 16001
 ## Title: LazyShaman
 ## Notes: Shaman helpers: a totem bar with timers and sets, weapon buff and shield buttons, ankh count, cure buttons, a Purge mark and a Ghost Wolf reminder.
-## Version: 0.1.3
+## Version: 0.1.4
+## X-Whats-New: 0.1.4 | After an update, what changed now shows here in chat.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## X-Curse-Project-ID: 1854136
 ## IconTexture: Interface\AddOns\LazyShaman\media\icon
-## SavedVariables: LazyShamanDB
+## SavedVariables: LazyShamanDB, LazyShamanSeen
 ## OptionalDeps: ForeverLazy
 
 Debug.lua
