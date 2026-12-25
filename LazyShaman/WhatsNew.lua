@@ -1,6 +1,10 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.2.0", changes = {
+        "Merry Christmas!",
+        "The shaman panel now folds into the left edge of the screen behind a slim tab. Point at the tab and it slides out; right-click the tab to keep it out; drag the tab to move it up or down. In a fight it opens and shuts at once, and the totem warnings carry on while it is away.",
+    } },
     { version = "0.1.5", changes = {
         "Fully restart the game after updating (this version adds a new file).",
         "One What's new window for all of my addons. After an update it opens by itself and lists every addon you have installed, each with its logo. Open it any time with /ls new.",

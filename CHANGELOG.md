@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0
+
+Merry Christmas!
+
+### New
+- The shaman panel now folds into the left edge of the screen behind a slim tab. Point at the tab and it slides out; right-click the tab to keep it out; drag the tab to move it up or down. In a fight it opens and shuts at once, and the totem warnings carry on while it is away.
+
 ## 0.1.5
 
 Fully restart the game after updating (this version adds a new file).
