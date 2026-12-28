@@ -38,3 +38,9 @@ Type `/ls debug` in chat. It prints your version and any errors from this addon 
 ## 💤 Want the whole package?
 
 LazyShaman is one part of [Forever Lazy](https://github.com/everyday3d/ForeverLazy): arrows and a quest route planner, bags, unit frames, action bars and more in one addon.
+
+## Get BoxerUI
+
+[![BoxerUI: the all-in-one UI](https://raw.githubusercontent.com/everyday3d/BoxerUI/main/art/header.png)](https://www.curseforge.com/wow/addons/boxerui)
+
+**[BoxerUI](https://www.curseforge.com/wow/addons/boxerui)** is our all-in-one UI: one download, one glass look, one very good boxer.
