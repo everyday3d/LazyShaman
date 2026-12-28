@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.3.1", changes = {
+        "Rounder corners on windows, buttons and panels, and switches where there were still tick boxes.",
+    } },
     { version = "0.3.0", changes = {
         "The options page has a new look: a title band, a switch for each setting and teal buttons.",
         "Fully quit and restart the game after updating (there is a new file).",
@@ -29,11 +32,5 @@ ns.NewsData = {
     { version = "0.1.1", changes = {
         "Fully restart the game after updating (this version adds a new file).",
         "A new look: the shaman windows, buttons and close buttons use the same navy and gold style as Forever Lazy.",
-    } },
-    { version = "0.1.0", changes = {
-        "First release: Forever Lazy's shaman helpers as an addon of their own.",
-        "Totem bar with timers, pop-out totem menus, Solo, Dungeon and Healing sets, a drop-the-set button and key, and totem recall",
-        "Out of range warning, weapon buff and shield buttons, ankh count, cure buttons, Purge mark and Ghost Wolf reminder",
-        "A settings page under Options, AddOns",
     } },
 }
